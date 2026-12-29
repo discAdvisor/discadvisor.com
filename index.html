@@ -12,8 +12,11 @@
 <meta property="og:title" content="discAdvisor — your music collection, in sync with Discogs">
 <meta property="og:description" content="discAdvisor keeps your music collection, wishlist and lists in sync with Discogs. For iPhone, iPad, Android, Windows and Mac.">
 <meta property="og:url" content="https://discadvisor.com/">
-<meta property="og:image" content="https://discadvisor.com/assets/icon-512.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://discadvisor.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- banner --><!-- /banner -->
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -28,6 +31,7 @@
   </a>
   <nav class="site-nav" aria-label="Main">
     <a href="/#tracklist">Features</a>
+    <a href="/#screens">Screens</a>
     <a href="/#discogs">Discogs</a>
     <a href="/#liner-notes">About</a>
     <a href="/support/">Support</a>
@@ -86,16 +90,52 @@
   </div>
 </section>
 
+<section id="screens" class="wrap section" aria-labelledby="screens-title">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Sleeve art</div>
+      <h2 id="screens-title">Your listening room,<br>on every screen.</h2>
+    </div>
+    <p>The same app on your phone, your tablet and your computer.</p>
+  </div>
+  <figure class="desktop-shot">
+    <img src="/assets/screens/desktop-home.webp" srcset="/assets/screens/desktop-home-1200.webp 1200w, /assets/screens/desktop-home.webp 2000w" sizes="(max-width:1200px) 100vw, 1136px" alt="The Home page of discAdvisor on a computer: a record picked for tonight, the numbers of the collection and the records added recently" width="2000" height="1250" loading="lazy">
+  </figure>
+  <div class="shots" tabindex="0" role="group" aria-label="discAdvisor on a phone">
+      <figure class="shot">
+        <div class="phone"><img src="/assets/screens/phone-home.webp" alt="Home page: tonight’s pick and the numbers of the collection" width="600" height="1304" loading="lazy"></div>
+        <figcaption>A pick for tonight</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/screens/phone-crate.webp" alt="Crate page: covers of the records in the collection" width="600" height="1304" loading="lazy"></div>
+        <figcaption>Every record you own</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/screens/phone-record.webp" alt="Page of a record: plays, last played, rating and cleaning status" width="600" height="1304" loading="lazy"></div>
+        <figcaption>Plays, rating, cleaning</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/screens/phone-lists.webp" alt="Lists page: lists and smart lists" width="600" height="1304" loading="lazy"></div>
+        <figcaption>Lists for every mood</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/screens/phone-tracks.webp" alt="A list of tracks from different records" width="600" height="1304" loading="lazy"></div>
+        <figcaption>Single tracks, too</figcaption>
+      </figure>
+  </div>
+  <p class="shots-note">The albums and artists in these pictures are invented.</p>
+</section>
+
 <section id="discogs" class="wrap section" aria-labelledby="discogs-title">
   <div class="split">
     <div>
       <div class="eyebrow">In sync with Discogs</div>
       <h2 id="discogs-title">Sign in with Discogs. Your collection follows you.</h2>
-      <p>Your collection, folders, wishlist, conditions, notes and custom fields sync both ways with your own Discogs account. Removals always ask first, and every sync keeps a safety backup.</p>
+      <p>Your collection, folders, wishlist, conditions, notes and custom fields sync both ways with your own Discogs account. Removals from Discogs always ask first, and the app keeps a safety backup before it removes anything.</p>
       <p class="notice">discAdvisor uses the Discogs API but is not affiliated with, sponsored or endorsed by Discogs. “Discogs” is a trademark of Zink Media, LLC. Data provided by <a href="https://www.discogs.com">Discogs</a>.</p>
     </div>
     <div>
-      <div class="phone"><div class="phone-fallback"><img src="/assets/icon.svg" alt="" width="88" height="88"><span>Screenshots coming soon</span></div></div>
+      <div class="phone"><img src="/assets/screens/phone-folders.webp" alt="The Folders page of discAdvisor on a phone, with the folders of a Discogs collection" width="600" height="1304" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -117,12 +157,15 @@
 <section id="download" class="wrap section download" aria-labelledby="download-title">
   <img src="/assets/icon.svg" alt="discAdvisor app icon" width="96" height="96">
   <h2 id="download-title">Drop the needle.</h2>
+  <!-- stores: written by tools/stores.py -->
   <p>Coming soon to every store.</p>
   <div class="stores">
-    <span class="store" aria-disabled="true">App Store</span>
-    <span class="store" aria-disabled="true">Google Play</span>
-    <span class="store" aria-disabled="true">Microsoft Store</span>
+    <span class="store"><small>Coming soon</small>App Store<i>iPhone and iPad</i></span>
+    <span class="store"><small>Coming soon</small>Mac App Store<i>Mac</i></span>
+    <span class="store"><small>Coming soon</small>Google Play<i>Android</i></span>
+    <span class="store"><small>Coming soon</small>Microsoft Store<i>Windows</i></span>
   </div>
+  <!-- /stores -->
 </section>
 </main>
 <footer class="site-footer">

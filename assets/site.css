@@ -76,6 +76,19 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .track h3{font-family:var(--body);font-weight:600;font-size:19px;letter-spacing:0}
 .track p{margin:4px 0 0;color:var(--muted);font-size:15px}
 
+/* Screens */
+.desktop-shot{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line3);box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.desktop-shot img{display:block;width:100%;height:auto}
+.shots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:40px}
+.shot{margin:0}
+.shot .phone{width:100%;border-width:6px;border-radius:30px}
+.shot figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--soft)}
+.shots-note{margin:32px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+@media (max-width:900px){
+  .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px}
+  .shot{flex:0 0 min(62vw,240px);scroll-snap-align:center}
+}
+
 /* Discogs */
 .split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
 .split > div{flex:1 1 420px;min-width:0}
@@ -104,7 +117,13 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .download p{margin:0;font-size:18px;color:var(--soft)}
 .stores{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .store{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:14px;border:1.5px solid var(--line3);color:var(--text);font-weight:600}
-.store[aria-disabled=true]{opacity:.7;cursor:default}
+.store{flex-direction:column;align-items:flex-start;justify-content:center;min-width:190px;padding:12px 22px;text-align:left;line-height:1.3;font-size:18px}
+.store small{font-size:12px;font-weight:500;color:var(--muted)}
+.store i{font-style:normal;font-size:13px;font-weight:500;color:var(--muted)}
+a.store{border-color:var(--orange)}
+a.store:hover{background:var(--orange);color:var(--ink)}
+a.store small{color:var(--orange)}
+a.store:hover small,a.store:hover i{color:var(--ink)}
 
 /* Footer */
 .site-footer{border-top:1px solid var(--line);background:var(--bg2);font-size:14px;color:var(--muted);line-height:1.7}
