@@ -23,7 +23,7 @@ else: lead = "Coming soon to every store."
 rows = [f"  <p>{lead}</p>", '  <div class="stores">']
 for key, (name, device, url) in STORES.items():
     if key in live:
-        rows.append(f'    <a class="store" href="{url}"><small>Available now</small>{name}<i>{device}</i></a>')
+        rows.append(f'    <a class="store" href="{url}" data-goatcounter-click="store-{key}"><small>Available now</small>{name}<i>{device}</i></a>')
     else:
         rows.append(f'    <span class="store"><small>Coming soon</small>{name}<i>{device}</i></span>')
 rows.append("  </div>")
