@@ -54,10 +54,11 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .turntable{position:relative;overflow:hidden;width:480px;max-width:100%;aspect-ratio:1/1;border-radius:28px;background:var(--card);border:1px solid var(--line2);box-shadow:0 40px 80px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
 .record{width:84%;aspect-ratio:1/1;border-radius:50%;border:3px solid var(--line2);display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(0,0,0,.6);
   background:repeating-radial-gradient(circle at center,#121010 0 2px,#26201C 2px 3px,#121010 3px 5px);animation:spin 6s linear infinite}
-.label{width:36%;aspect-ratio:1/1;border-radius:50%;background:var(--orange);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink)}
-.label b{font-family:var(--display);font-weight:800;font-size:clamp(12px,2.2vw,18px)}
-.label small{font-family:var(--mono);font-size:10px;letter-spacing:.14em}
-.label i{width:10px;height:10px;border-radius:50%;background:var(--bg);margin-top:6px}
+.label{position:relative;width:36%;aspect-ratio:1/1;border-radius:50%;background:var(--orange);color:var(--ink);line-height:1;white-space:nowrap}
+.label>*{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.label b{top:31%;font-family:var(--display);font-weight:800;font-size:clamp(12px,2.2vw,18px)}
+.label small{top:69%;font-family:var(--mono);font-size:clamp(8px,2.2vw,10px);letter-spacing:.14em}
+.label i{width:10px;height:10px;border-radius:50%;background:var(--bg)}
 .tonearm{position:absolute;top:18px;right:14px;width:31%;height:auto}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.record{animation-play-state:paused}html{scroll-behavior:auto}}
