@@ -51,7 +51,7 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .platforms{font-size:14px;color:var(--muted)}
 .turntable-col{flex:1 1 380px;min-width:0;display:flex;justify-content:center}
-.turntable{position:relative;width:480px;max-width:100%;aspect-ratio:1/1;border-radius:28px;background:var(--card);border:1px solid var(--line2);box-shadow:0 40px 80px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+.turntable{position:relative;overflow:hidden;width:480px;max-width:100%;aspect-ratio:1/1;border-radius:28px;background:var(--card);border:1px solid var(--line2);box-shadow:0 40px 80px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
 .record{width:84%;aspect-ratio:1/1;border-radius:50%;border:3px solid var(--line2);display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(0,0,0,.6);
   background:repeating-radial-gradient(circle at center,#121010 0 2px,#26201C 2px 3px,#121010 3px 5px);animation:spin 6s linear infinite}
 .label{width:36%;aspect-ratio:1/1;border-radius:50%;background:var(--orange);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink)}
@@ -60,7 +60,14 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .label i{width:10px;height:10px;border-radius:50%;background:var(--bg);margin-top:6px}
 .tonearm{position:absolute;top:18px;right:14px;width:31%;height:auto}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.record{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.record{animation-play-state:paused}html{scroll-behavior:auto}}
+.turntable.playing .record{animation-play-state:running}
+.turntable.stopped .record{animation-play-state:paused}
+.deck-btn{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line2);background:var(--bg);color:var(--soft);font-family:var(--mono);font-size:12px;letter-spacing:.06em;cursor:pointer}
+.deck-btn[hidden]{display:none}
+.deck-btn:hover{color:var(--orange)}
+.deck-btn i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.playing .deck-btn i{background:var(--orange)}
 
 /* Tracklist */
 .band{border-top:1px solid var(--line);background:var(--bg2)}
